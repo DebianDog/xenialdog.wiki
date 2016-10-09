@@ -7,7 +7,7 @@ Never use the same **casper** folder name for more XenialDog frugal install on d
 
 Boot with initrd.lz created with update-initramfs. Official initrd.lz from Ubuntu has some modifications to support encrypted save file or partition.
 
-Example boot code after extracting /casper folder from the iso on top of sda1.  
+Example boot code (grub legacy or grub4dos) after extracting /casper folder from the iso on top of sda1.  
 
     title XenialDog no save (sda1)
     root=(hd0,0)
