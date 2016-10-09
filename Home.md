@@ -1,6 +1,6 @@
 Welcome to the xenialdog wiki!
 
-**Two boot methods available for MintPup:**  
+**Two boot methods available for XenialDog:**  
 Click the links for more information.
 
 **1.** [XenialDog porteus-boot](https://github.com/DebianDog/xenialdog/wiki/Porteus-boot) – porteus initrd1.xz made for Ubuntu kernel (thanks to Fred and [sfs](http://www.puppyrus.org/)).  
