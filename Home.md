@@ -7,6 +7,6 @@ Click the links for more information.
 Chose this one if you are familiar with Porteus or Puppy linux.  
 Option to use encrypted save file.
 
-**2.** [XenialDog casper-boot](https://github.com/DebianDog/xenialdog/wiki/Casper-boot) – Ubuntu/Mint initrd.lz created with update-initramfs.  
+**2.** [XenialDog casper-boot](https://github.com/DebianDog/xenialdog/wiki/Casper-boot) – Ubuntu initrd.lz created with update-initramfs.  
 Chose this one if you are familiar with Ubuntu or Debian-Squeeze save file options.  
 Option to use encrypted save file or encrypted partition.
