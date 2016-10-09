@@ -7,7 +7,7 @@ Never use the same **casper** folder name for more XenialDog frugal install on d
 It is not the exact Porteus boot method since it uses .squashfs modules extension instead .xzm and /casper instead /porteus folder, but the save file options are the same as in Porteus.
 **copy2ram** parameter will copy all available modules inside /casper and its subfolders in <span>RAM</span>.
 
-Boot code examples after copy /casper folder from the iso at top of sda1:
+Boot code examples (grub legacy or grub4dos) after copy /casper folder from the iso at top of sda1:
 
 Copy to <span>RAM</span> without saving changes:
 
